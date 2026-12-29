@@ -17,3 +17,13 @@ GC content ranged from 45.78% to 45.90%.
 55 pairwise genetic distances were calculated, with a mean distance of 0.00265.
 The Neighbor-Joining tree showed close genetic relationships among most isolates, with one comparatively divergent isolate.
 These findings describe the selected Dhaka isolates and should not be generalized to global DENV-2 diversity.
+## Visualizations
+
+### GC Content
+![GC Content](figures/gc_content.png)
+
+### Genetic Distance Heatmap
+![Genetic Distance Heatmap](figures/distance_heatmap.png)
+
+### Phylogenetic Tree
+![Phylogenetic Tree](figures/phylogenetic_tree.png)
