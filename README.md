@@ -40,3 +40,16 @@ These findings describe the selected Dhaka isolates and should not be generalize
 
 ### Phylogenetic Tree
 ![Phylogenetic Tree](figures/phylogenetic_tree.png)
+## Limitations
+
+- The analysis includes only 11 quality-filtered genomes from Dhaka, Bangladesh.
+- The samples cover a limited collection period (July–August 2023).
+- The Neighbor-Joining tree is exploratory and does not include bootstrap support.
+- The results cannot establish direct transmission or represent global DENV-2 diversity.
+
+## References
+
+- [NCBI Nucleotide Database](https://www.ncbi.nlm.nih.gov/nuccore/)
+- [Biopython](https://biopython.org/)
+- [MAFFT Multiple Sequence Alignment](https://mafft.cbrc.jp/alignment/software/)
+- [Google Colab](https://colab.research.google.com/)
