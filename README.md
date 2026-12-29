@@ -1,8 +1,8 @@
-# dengue--comparative-genomics
+# dengue--comparative-genomics 
 Comparative genomic and phylogenetic analysis of Dengue Virus Type 2 (DENV-2) using Python, Biopython, multiple sequence alignment, and genetic distance analysis.
-Dataset-
+## Dataset
 Twenty publicly available DENV-2 genome sequences were collected from NCBI. After quality control, 11 genomes with no ambiguous bases or duplicate sequences were retained for analysis. The retained genomes originated from Dhaka, Bangladesh, and were collected between July and August 2023.
-methods-
+## methods
  Retrieved DENV-2 genome sequences from NCBI in FASTA format.
  Performed sequence quality control and filtered ambiguous and duplicate sequences.
  Calculated nucleotide composition and GC content using Biopython.
@@ -10,7 +10,7 @@ methods-
  Calculated pairwise genetic distances and visualized them as a heatmap.
  Constructed a Neighbor-Joining phylogenetic tree to explore genetic relationships.
  Exported the results, visualizations, and metadata for interpretation.
-Results-
+## Results
 11 of 20 DENV-2 genomes passed quality control.
 Each retained genome was 10,723 nucleotides long.
 GC content ranged from 45.78% to 45.90%.
