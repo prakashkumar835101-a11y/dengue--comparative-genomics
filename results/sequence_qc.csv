@@ -1,0 +1,21 @@
+Accession,Description,Length,Ambiguous_bases,Ambiguous_percent,Duplicate_sequence
+QB511800.1,"QB511800.1 Dengue virus type 2 isolate GA90573/DV2/D23/72, complete genome",10723,0,0.0,False
+QB511799.1,"QB511799.1 Dengue virus type 2 isolate GA90572/DV2/D23/66, complete genome",10723,0,0.0,False
+QB511798.1,"QB511798.1 Dengue virus type 2 isolate GA90571/DV2/D23/61, complete genome",10723,0,0.0,False
+QB511797.1,"QB511797.1 Dengue virus type 2 isolate GA90570/DV2/D23/60, complete genome",10723,0,0.0,False
+QB511796.1,"QB511796.1 Dengue virus type 2 isolate GA90569/DV2/D23/59, complete genome",10723,0,0.0,False
+QB511795.1,"QB511795.1 Dengue virus type 2 isolate GA90568/DV2/D23/50, complete genome",10723,0,0.0,False
+QB511794.1,"QB511794.1 Dengue virus type 2 isolate GA90567/DV2/D23/48, complete genome",10723,0,0.0,False
+QB511793.1,"QB511793.1 Dengue virus type 2 isolate GA90566/DV2/D23/33, complete genome",10723,0,0.0,False
+QB511792.1,"QB511792.1 Dengue virus type 2 isolate GA90565/DV2/D23/30, complete genome",10723,0,0.0,False
+QB511791.1,"QB511791.1 Dengue virus type 2 isolate GA90564/DV2/D23/17, complete genome",10723,0,0.0,False
+QB511790.1,"QB511790.1 Dengue virus type 2 isolate GA90563/DV2/D23/5, complete genome",10723,0,0.0,False
+OZ583425.1,"OZ583425.1 dengue virus type 2 isolate Yale-DN02976 genome assembly, complete genome: monopartite",10605,1318,12.43,False
+OZ583418.1,"OZ583418.1 dengue virus type 2 isolate Yale-DN03068 genome assembly, complete genome: monopartite",10563,3182,30.12,False
+OZ583415.1,"OZ583415.1 dengue virus type 2 isolate Yale-DN03080 genome assembly, complete genome: monopartite",10604,1832,17.28,False
+OZ583412.1,"OZ583412.1 dengue virus type 2 isolate Yale-DN03075 genome assembly, complete genome: monopartite",10604,1582,14.92,False
+OZ583411.1,"OZ583411.1 dengue virus type 2 isolate Yale-DN02968 genome assembly, complete genome: monopartite",9215,3177,34.48,False
+OZ583410.1,"OZ583410.1 dengue virus type 2 isolate Yale-DN03067 genome assembly, complete genome: monopartite",10606,876,8.26,False
+OZ583408.1,"OZ583408.1 dengue virus type 2 isolate Yale-DN02979 genome assembly, complete genome: monopartite",10596,202,1.91,False
+OZ583400.1,"OZ583400.1 dengue virus type 2 isolate Yale-DN03078 genome assembly, complete genome: monopartite",10512,813,7.73,False
+OZ583392.1,"OZ583392.1 dengue virus type 2 isolate Yale-DN03064 genome assembly, complete genome: monopartite",10604,2234,21.07,False
