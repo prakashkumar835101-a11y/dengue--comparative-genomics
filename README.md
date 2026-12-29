@@ -10,3 +10,10 @@ methods-
  Calculated pairwise genetic distances and visualized them as a heatmap.
  Constructed a Neighbor-Joining phylogenetic tree to explore genetic relationships.
  Exported the results, visualizations, and metadata for interpretation.
+Results-
+11 of 20 DENV-2 genomes passed quality control.
+Each retained genome was 10,723 nucleotides long.
+GC content ranged from 45.78% to 45.90%.
+55 pairwise genetic distances were calculated, with a mean distance of 0.00265.
+The Neighbor-Joining tree showed close genetic relationships among most isolates, with one comparatively divergent isolate.
+These findings describe the selected Dhaka isolates and should not be generalized to global DENV-2 diversity.
