@@ -16,6 +16,13 @@ Twenty publicly available DENV-2 genome sequences were collected from NCBI. Afte
  Install the required tools: Biopython, Pandas, NumPy, Matplotlib, Seaborn, and MAFFT.
  Run the notebook cells in order, ensuring the input FASTA files and file paths are available.
  Review the generated results and figures.
+ ## Repository Structure
+
+- `data/raw/` — Original DENV-2 genome sequences.
+- `data/processed/` — Cleaned and aligned genome sequences.
+- `results/` — Quality control, metadata, genetic distances, and phylogenetic tree data.
+- `figures/` — GC content graph, distance heatmap, and phylogenetic tree image.
+- `denv2-comparative-genomics-analysis.ipynb` — Complete analysis notebook.
 ## Results
 11 of 20 DENV-2 genomes passed quality control.
 Each retained genome was 10,723 nucleotides long.
