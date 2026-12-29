@@ -10,6 +10,12 @@ Twenty publicly available DENV-2 genome sequences were collected from NCBI. Afte
  Calculated pairwise genetic distances and visualized them as a heatmap.
  Constructed a Neighbor-Joining phylogenetic tree to explore genetic relationships.
  Exported the results, visualizations, and metadata for interpretation.
+## How to Run
+ Download or clone this repository.
+ Open `denv2-comparative-genomics-analysis.ipynb` in Google Colab.
+ Install the required tools: Biopython, Pandas, NumPy, Matplotlib, Seaborn, and MAFFT.
+ Run the notebook cells in order, ensuring the input FASTA files and file paths are available.
+ Review the generated results and figures.
 ## Results
 11 of 20 DENV-2 genomes passed quality control.
 Each retained genome was 10,723 nucleotides long.
